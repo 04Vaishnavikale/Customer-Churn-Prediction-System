@@ -1,0 +1,54 @@
+A machine learning project that predicts customer churn by analyzing customer data and behavior patterns. The project includes data preprocessing, exploratory data analysis, model training, and evaluation to identify customers at risk of leaving.
+
+# 🔮 Customer Churn Prediction System
+
+> End-to-end ML system predicting customer churn with **93% ROC-AUC**,
+> deployed as an interactive Streamlit dashboard.
+
+## 📊 Results
+| Model | ROC-AUC |
+|-------|---------|
+| Logistic Regression | 0.8339 |
+| Gradient Boosting | 0.8334 |
+| LightGBM | 0.8199 |
+| Random Forest | 0.8189 |
+| **XGBoost (Tuned)** | **0.9387** |
+
+## 💰 Business Impact
+- Identified customers with **70% churn rate** using engineered features
+- High risk customers are **3.3x more likely** to churn
+- Model catches **78% of actual churners**
+
+## 🛠 Tech Stack
+`Python` `XGBoost` `LightGBM` `TensorFlow` `SHAP`
+`Optuna` `Streamlit` `Scikit-learn` `Pandas` `NumPy`
+
+## 📁 Project Structure
+churn-prediction/
+├── notebooks/          # 6 Jupyter notebooks
+├── src/                # Python modules
+├── app/                # Streamlit dashboard
+├── data/               # Processed datasets
+├── models/             # Saved model files
+└── reports/            # Visualizations
+
+## 🚀 Quick Start
+```bash
+git clone https://github.com/YOURUSERNAME/customer-churn-prediction
+cd customer-churn-prediction
+pip install -r requirements.txt
+streamlit run app/dashboard.py
+```
+
+## 📈 Key Findings
+1. Month-to-month contracts have **3.7x higher churn rate**
+2. Fiber optic customers churn at **42%** vs 19% for DSL
+3. First 12 months is **highest risk period**
+4. Higher monthly charges = more likely to churn
+5. tenure is strongest predictor **(correlation: -0.35)**
+
+## 🔍 Explainability
+Used SHAP values to explain individual predictions:
+- Global feature importance
+- Per-customer waterfall plots
+- Business-friendly risk reports
